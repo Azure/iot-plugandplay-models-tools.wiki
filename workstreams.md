@@ -2,23 +2,21 @@
 
 ## Action items
 
-- [ ] Email kicking off feature team 
-- [ ] Confirm resources 
+- [x] Email kicking off feature team 
+- [x] Confirm resources 
 
 ## Define MVP
 
-- What must be true for Nov GA
+- [ ] What must be true for Nov GA
 
-## Design for index
+## Design Foundations
 
 - Use cases from Brian for future
-- Spec for index
-- Build processor for repo -> index
+- Spec for folder/file structure
 
 ## GitHub pipeline
 
-- PM spec for GitHub pipeline
-- Create the GitHub organization
+- [ ] Spec for GitHub pipeline
 - Build validators
 - Handle CODEOWNERS
 - Migrate public models into GitHub
