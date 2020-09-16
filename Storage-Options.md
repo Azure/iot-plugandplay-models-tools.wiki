@@ -9,6 +9,11 @@ The prototype started with Git Hub Pages, but we believe there are more options 
 - **Pros**: Integrated into GitHub workflow
 - **Cons**: No control over the publishing process
 
+## Git Hub Raw
+- **Pros**: No need to copy files
+- **Cons**: SLA 
+
+
 ## Storage (Blobs)
 
 - **Pros**: Solid, well-known azure service. CDN integrated
