@@ -6,15 +6,32 @@ The prototype started with Git Hub Pages, but we believe there are more options 
 
 ## Git Hub Pages
 
-- **Pros**: Integrated into GitHub workflow
-- **Cons**: No control over the publishing process
+- **Pros**: 
+   * Integrated into GitHub workflow
+   * Integrated CDN
+   
+- **Cons**: 
+   * No control over the publishing process
+   * May not yet support 99.95% SLA
+   * Feature new and still evolving
 
 ## Git Hub Raw
-- **Pros**: No need to copy files
-- **Cons**: SLA 
+- **Pros**: 
+   * No need to copy files
 
+- **Cons**: 
+   * Unclear SLA 
 
 ## Storage (Blobs)
 
-- **Pros**: Solid, well-known azure service. CDN integrated
-- **Cons**: Require to configure credentials to access Storage
+- **Pros**: 
+    * Solid, well-known azure service
+    * CDN integrated
+    * Clear path to JEDI deployment
+    * Azure SLA
+    * Multiple storage deployments to mitigate outage 
+
+- **Cons**: 
+    * Additional complexity in solution
+    * Incremental support costs 
+    * Require to configure credentials to access Storage
