@@ -7,7 +7,7 @@
 
 ## Define MVP
 
-- [ ] What must be true for Nov GA
+- [x] What must be true for Nov GA. [[MVP-GA]]
 
 ## Design Foundations
 
