@@ -20,7 +20,8 @@ The prototype started with Git Hub Pages, but we believe there are more options 
    * No need to copy files
 
 - **Cons**: 
-   * Unclear SLA 
+   * Unclear SLA
+   * File headers need to be corrected
 
 ## Storage (Blobs)
 
