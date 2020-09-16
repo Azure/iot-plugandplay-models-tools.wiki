@@ -5,5 +5,5 @@ Identified [[workstreams]]
 This wiki hosts the following specs.
 
 - [[Resolution Convention]]
-- [[Incoming PRs validation]]
+- [[Validation-Pipeline]]
 - [[Resolvers]]
