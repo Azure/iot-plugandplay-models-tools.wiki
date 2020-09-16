@@ -6,10 +6,10 @@ The prototype started with Git Hub Pages, but we believe there are more options 
 
 ## Git Hub Pages
 
-**Pros**: Integrated into GitHub workflow
-**Cons**: No control over the publishing process
+- **Pros**: Integrated into GitHub workflow
+- **Cons**: No control over the publishing process
 
 ## Storage (Blobs)
 
-**Pros**: Solid, well-known azure service. CDN integrated
-**Cons**: Require to configure credentials to access Storage
+- **Pros**: Solid, well-known azure service. CDN integrated
+- **Cons**: Require to configure credentials to access Storage
