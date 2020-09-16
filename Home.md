@@ -7,4 +7,5 @@ This wiki hosts the following specs.
 - [[MVP-GA]]
 - [[Resolution Convention]]
 - [[Validation-Pipeline]]
+- [[Storage Options]]
 - [[Resolvers]]
