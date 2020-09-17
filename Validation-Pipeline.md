@@ -2,20 +2,21 @@
 Upon issuing a pull request, a user can expect that the following validations will be executed.
 
 ## PR Validation checks
-1. The `@id` property of the root element will be inspected.
-    + If the value isn't a valid DTMI, the request will fail.
-1. The `@id` property of the root element will be compared to the file path. The DTMI will be converted to lower-case; all `:` will be replaced with `/`; all `;` will be replaced with `-`; `.json` will be appended.
+Order to be determined
++ The `@id` property of the root element will be inspected.
+    + If the value isn't a valid user-generated [DTMI](https://github.com/Azure/digital-twin-model-identifier#validation-regular-expressions), the request will fail.
++ The `@id` property of the root element will be compared to the file path. The DTMI will be converted to lower-case; all `:` will be replaced with `/`; all `;` will be replaced with `-`; `.json` will be appended.
     + This **MUST** match the file name or the request will fail.
     >Example: a file defining `dtmi:com:Example:Person;1` would be **required** to be in a file in `./dtmi/com/example/person-1.json`. Similarly, a file defining `dtmi:COM:ExAmPlE:PeRsOn;1` would be required to be in the file `./dtmi/com/example/person-1.json`. This means that even though the DTMI are case-sensitive, the file structure holding the files is not. Additional information on the case sensitivity can be found in [Resolution Convention](./resolution-convention.md#casing)
-1. Any specified `@id` on sub elements will be checked to see if it *resembles* a DTMI. If not, it will be ignored.
++ Any specified `@id` on sub elements will be checked to see if it *resembles* a DTMI. If not, it will be ignored.
     + If so, the DTMI **MUST** follow a namespace scoping.
     > Example: a file specifying `dtmi:com:example:person;1` can have a schema defined for `dtmi:com:example:person:phoneNumber;1` but cannot have a schema defined for `dtmi:com:telephone:number;1`
-1. The DTDL parser (likely existing C# implementation is expected to be used) will run against the submitted file(s) and ensure they will parse appropriately.
++ The DTDL parser (likely existing C# implementation is expected to be used) will run against the submitted file(s) and ensure they will parse appropriately.
     + Failure to parse will fail the request.
-1. Attempts will be made to scan for secrets and inappropriate content using existing tooling.
++ Attempts will be made to scan for secrets and inappropriate content using existing tooling.
     + Any secrets of content items will be marked as *warnings* instead of *errors*.
-1. The default branch will include branch security and `./CODEOWNERS` file to alert any code owners that have been previously configured
-1. No deletions or renames are allowed.
++ The default branch will include branch security and `./CODEOWNERS` file to alert any code owners that have been previously configured
++ No deletions or renames are allowed.
     + Will generate warnings as these could be **major** breaking changes to devices using them in production.
 
 ## Expected validation failures
