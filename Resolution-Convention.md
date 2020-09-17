@@ -59,7 +59,7 @@ C:\localModelRepo\dtmi\com\example\thermostat-1.json
 
 The model repo must guarantee that all `@id` included in the interfaces are unique accross the repo to avoid collisions when loading different models.
 
-- `@id` elements from interfaces are guaranteed to be unique by the `model-index.json` file.
+- `@id` elements from interfaces are guaranteed to be unique by the folder/file convention.
 - All other `@id` elements from schemas, fields, and properties must be _under_ the root DTMI established by the interface.
 
 :heavy_check_mark: Valid
