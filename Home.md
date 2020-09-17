@@ -4,8 +4,8 @@ Identified [[Workstreams]]
 
 This wiki hosts the following specs.
 
-- [[MVP-GA]]
-- [[Resolution Convention]]
-- [[Validation-Pipeline]]
-- [[Storage Options]]
+- [x] [[MVP-GA]]
+- [x] [[Resolution Convention]]
+- [x] [[Validation-Pipeline]]
+- [x] [[Storage Options]]
 - [[Resolvers]]
