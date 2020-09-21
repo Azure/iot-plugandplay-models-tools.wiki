@@ -18,7 +18,10 @@ The resolver is responsible for:
 
 ## Calculate Dependencies
 
-DTDL v2 allows to reference external interfaces in `extends` and `@Component`, there is only one level of nested `@Component`, `extends` can have multiple levels and can contain components.
+DTDL v2 allows to reference external interfaces in `extends` and `@Component`:
+
+- There is only one level of nested `@Component`
+- `extends` can have multiple levels and can contain components.
 
 
 
