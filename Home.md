@@ -8,5 +8,5 @@ This wiki hosts the following specs.
 - [x] [[Resolution Convention]]
 - [x] [[Validation-Pipeline]]
 - [x] [[Storage Options]]
-- [[Resolvers]]
+- [ ] [[Resolvers]]
 - [ ] [[Test Environments]]
