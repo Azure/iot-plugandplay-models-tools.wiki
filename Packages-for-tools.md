@@ -7,3 +7,5 @@ Use packages to distribute tools like.
 - dtdl2-validator
 
 We need to think how to move these commands to the CLI
+
+Dont forget to include tests to validate
