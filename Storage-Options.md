@@ -1,5 +1,8 @@
 # Storage Options
 
+> Update 9/24. The current POR is to use Storage Blobs with Static Web Sites.
+
+
 Models available in the GitHub repo (after being approved and merged into `master`) must be available at a known URL that provides product scales guarantees (availability, performance, security, etc..)
 
 The prototype started with Git Hub Pages, but we believe there are more options to consider:
