@@ -48,7 +48,7 @@ When the resolver can't find ALL the required interfaces, it will return an EMPT
 
 ## Libraries, CLI, Samples
 
-The **DMR Client SDK** will be available as a package (NuGet, NPM, Maven, PiP) with a library to be consumed by any application using the targeted language.
+The **DMR Client SDK** will be available as a package (NuGet, NPM, Maven, PiPi) with a library to be consumed by any application using the targeted language.
 
 > Internal versions are available in the ADO feed: [https://dev.azure.com/azure-iot-pnp/azure-iot-pnp-libraries](https://dev.azure.com/azure-iot-pnp/azure-iot-pnp-libraries/_packaging?_a=feed&feed=azure.iot.pnp.libraries%40Release)
 
@@ -65,7 +65,7 @@ We will provide samples to showcase how to interact with the DMR
 The libraries, namespaces and libraries will use the next prefixes:
 
 - [TBD] `Azure.DeviceModelRepo.Client`
-- [TBD] `dmr-cli`
+- [TBD] `dmr-client`
 
 
 ## Releases by Language
