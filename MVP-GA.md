@@ -18,4 +18,3 @@
 ## Known Limitations
 - Resolver Client/Resolver SDK might not be ready for public consumption.
 - Federation limited to a single repo at a resolve time
-- 
