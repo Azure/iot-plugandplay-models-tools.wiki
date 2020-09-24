@@ -17,13 +17,24 @@ The resolver is responsible for:
 1. Allow to acquire the interfaces ahead of time (before parsing)
 1. Allow to configure the DTDL parser to _resolve_ on demand
 
-
 ## Calculate Dependencies
 
 DTDL v2 allows to reference external interfaces in `extends` and `@Component`:
 
 - There is only one level of nested `@Component`
 - `extends` can have multiple levels and can contain components.
+
+The DMR client can resolve dependencies with two options
+- From the `extended.json` file (dependencies already pre-calculated)
+- From the client, making one call per interface and composing the resulting Array
+
+## Federation
+
+The DMR client can work with a configurable registry, this value can point to a `local folder` or a `url`.
+
+For the MVP release we dont need to resolve from multiple repos at the same time, the feature will be enabled in a feature release.
+
+TBD. Handle repositories with authentication.
 
 ## Error Handling
 
