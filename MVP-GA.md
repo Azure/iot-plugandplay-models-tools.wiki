@@ -1,11 +1,11 @@
 # What must be true for GA
 
+- [x] GitHub repos/org owned by Microsoft 
+- [x] Production scale service readiness (Storage, DNS) 
 - [ ] Contribution guidelines published. [Paul]
 - [ ] CELA, SDL, PLR signoff [Ilie & Nishitha]
 - [ ] Comms to partners [Rido]
-- [x] GitHub repos/org owned by Microsoft 
 - [ ] Resolution convention fully defined and agreed by partners teams. Including folder structure, dependencies, federation, codeowners [Rido]
-- [x] Production scale service readiness (Storage, DNS) 
 - [ ] Checks during PR validation pipeline (automated + manual) [Paul]
 - [ ] Public models migrated [Rido]
 - [ ] IoT Explorer can resolve models from public repo (and custom repos) [Ilie]
