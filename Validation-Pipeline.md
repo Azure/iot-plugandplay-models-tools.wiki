@@ -25,7 +25,7 @@ Order to be determined
     + Check the DTMI with a list of reserved words (eg, azure) and produce warning if found
 
 ## Expected validation issues
-_ checks may run in parallel and order guaranteed_
+_checks may run in parallel; order not guaranteed_
 - Invalid DTMI (see above)
 - Invalid path structure (see above)
 - Invalid sub DTMI (see above)
