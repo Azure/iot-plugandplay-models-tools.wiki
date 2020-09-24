@@ -14,7 +14,7 @@
 - [ ] Process to deprecate existing assets (CLI, UX and private repos)[Rido]
 - [ ] Deprecating existing assets (CLI, UX and private repos)[Arun/Ilie]
 - [ ] Certification (AICS UX and CLI) integrated [Koichi]
-- [ ] Device Catalog publishing uses the model repo [Koichi]
+
 
 ## Known Limitations
 - Resolver Client/Resolver SDK might not be ready for public consumption.
