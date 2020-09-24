@@ -17,6 +17,7 @@ The resolver is responsible for:
 1. Allow to acquire the interfaces ahead of time (before parsing)
 1. Allow to configure the DTDL parser to _resolve_ on demand
 
+
 ## Calculate Dependencies
 
 DTDL v2 allows to reference external interfaces in `extends` and `@Component`:
@@ -51,7 +52,9 @@ We will provide samples to showcase how to interact with the DMR
 ### Naming
 
 The libraries, namespaces and libraries will use the next prefixes:
-[TBD] `Azure.DeviceModelRepo.Client`
+
+- [TBD] `Azure.DeviceModelRepo.Client`
+- [TBD] `dmr-cli`
 
 
 ## Releases by Language
