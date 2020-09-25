@@ -8,7 +8,7 @@
 - [ ] Resolution convention fully defined and agreed by partners teams. Including folder structure, dependencies, federation, codeowners [Rido]
 - [ ] Checks during PR validation pipeline (automated + manual) [Paul]
 - [ ] Public models migrated [Rido]
-- [ ] IoT Explorer can resolve models from public repo (and custom repos) [Ilie]
+- [ ] IoT Explorer can resolve models from public repo (and custom repos) [Ying]
 - [ ] New repo is documented in docs [Rido]
 - [ ] Resolution Samples (SDK and Client is not strictly required) [Paymaun]
 - [ ] Process to deprecate existing assets (CLI, UX and private repos)[Rido]
