@@ -11,8 +11,8 @@
 - [ ] IoT Explorer can resolve models from public repo (and custom repos) [Ying]
 - [ ] New repo is documented in docs [Rido]
 - [ ] Resolution Samples (SDK and Client is not strictly required) [Paymaun]
-- [ ] Process to deprecate existing assets (CLI, UX and private repos)[Houman]
-- [ ] Deprecating existing assets (CLI, UX and private repos)[Arun/Ilie]
+- [ ] Process to deprecate existing assets (REST API, CLI, UX and private repos)[Houman]
+- [ ] Deprecating existing assets (REST API, CLI, UX and private repos)[Arun/Ilie]
 - [ ] Certification (AICS UX and CLI) integrated [Koichi]
 
 
