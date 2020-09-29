@@ -11,5 +11,6 @@ This wiki hosts the following specs.
 - [x] [[Resolution Convention]]
 - [x] [[Validation-Pipeline]]
 - [x] [[Storage Options]]
-- [ ] [[Resolvers]]
-- [ ] [[Test Environments]]
+- [x] [[Resolvers]]
+- [x] [[Test Environments]]
+- [ ] [[Model Ownership]] 
