@@ -17,7 +17,7 @@ A DTMI can be translated to a relative path with the following rules:
 dtmi:com:example:Thermostat;1 -> dtmi/com/example/thermostat-1.json
 ```
 
-Folders or files are associated to `CODEOWNERS` (Spec TBD) to ensure that any future updates are reviewed by the user who initially created the folder.
+Folders or files are associated to `CODEOWNERS` (see [[Model-Ownership]])  to ensure that any future updates are reviewed by the user who initially created the folder.
 
 >Note: Once a DTMI is registered with a specific casing all other case variants will be stored under the same folder owned by the same user.
 
@@ -43,10 +43,10 @@ dtmi:com:example:thermostat;1 -> dtmi/com/example/thermostat-1.json
 
 Each IoT Model Repo will be accessible at a URL, where all paths are relative to the location of base repo URL.
 
-For a model repo at `https://iotmodels.github.io/registry` the referenced interfaces will be available from:
+For a model repo at `https://devicemodels.azure.com` the referenced interfaces will be available from:
 
 ```rest
-https://iotmodels.github.io/registry/dtmi/com/example/thermostat-1.json
+GET https://devicemodels.azure.com/dtmi/com/example/thermostat-1.json
 ```
 
 The same folder structure can be used locally with local file paths
