@@ -99,3 +99,42 @@ The model repo must guarantee that all `@id` included in the interfaces are uniq
 ```
 
 >Note: During the validation process we will validate all the interfaces under the same folder do not contain duplicated `@id` elements.
+
+## Dependencies
+
+DTDL interfaces can have dependencies to external (in a different file) interfaces for `extends` and `@component` schemas only. Any other dependencies are only supported with inline documents.
+
+- The DMR will not accept interfaces with external dependencies that cannot be resolved in the Public DMR.
+- There are no hard code limits for dependency depth.
+
+### Expanded dependencies
+
+Once the model -with all the interfaces- has been validated and accepted, the DMR will produce an `expanded` version of each interface with all their dependencies. 
+
+The `expanded` file follows the next rules:
+
+1. Use a JSON array of DTDL documents
+1. The root interface MUST be the first element in the Array
+1. Each interface MUST appear only once in the array 
+1. When there are no dependencies, the expanded version will be an Array of one element
+
+Given a dependency graph such as:
+
+```
+A->B->C
+```
+
+Will produce the next 6 files.
+
+```
+A.json
+A.expanded.json
+B.json
+B.expanded.json
+C.json
+C.expanded.json
+```
+Where `A.expanded.json` will include A, B and C, `B.expanded.json` includes B and C, and `C.expanded.json` includes an array of one element with C.
+
+
+
