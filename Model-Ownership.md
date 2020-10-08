@@ -14,8 +14,7 @@ The PR validation checks honor the GitHub PR workflow by looking at the new file
 # Global code owners
 * @ridomin 
 /dtmi/azure @montgomp
-/dtmi/azureiot @digimaun
-/dtmi/com/example @ridomin
-/dtmi/com/demo @ridomin
+/dtmi/com/example/thermostat- @digimaun
+
 ```
 
