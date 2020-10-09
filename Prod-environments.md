@@ -1,6 +1,6 @@
 The production environment consists of:
 
-## https://github.com/Azure/device-models/
+## https://github.com/Azure/iot-plugandplay-models/
 Repo with models to test the submission pipeline
 
 ## https://devicemodels.blob.core.windows.net/$web

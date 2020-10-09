@@ -1,6 +1,6 @@
 # Validation Pipeline
 
-_Discussion https://github.com/Azure/device-models-tools/issues/6_
+_Discussion https://github.com/Azure/iot-plugandplay-models-tools/issues/6_
 
 Upon issuing a pull request, a user can expect that the following validations will be executed.
 
@@ -8,10 +8,10 @@ Upon issuing a pull request, a user can expect that the following validations wi
 Order to be determined
 + The `@id` property of the root element will be inspected.
     + If the value isn't a valid user-generated [DTMI](https://github.com/Azure/digital-twin-model-identifier#validation-regular-expressions), the request will fail.
-+ The `@id` property of the root element will be compared to the file path, as defined in https://github.com/Azure/device-models-tools/wiki/Resolution-Convention#folder-and-file-structure
++ The `@id` property of the root element will be compared to the file path, as defined in https://github.com/Azure/iot-plugandplay-models-tools/wiki/Resolution-Convention#folder-and-file-structure
     + This **MUST** match the file name or the request will fail.
     >Example: a file defining `dtmi:com:Example:Person;1` would be **required** to be in a file in `./dtmi/com/example/person-1.json`. Similarly, a file defining `dtmi:COM:ExAmPlE:PeRsOn;1` would be required to be in the file `./dtmi/com/example/person-1.json`. This means that even though the DTMI are case-sensitive, the file structure holding the files is not. Additional information on the case sensitivity can be found in [Resolution Convention](./wiki/resolution-convention.md#casing)
-+ Any specified `@id` on sub elements will be checked to see if it *resembles* a DTMI. If not, it will be ignored, as described in https://github.com/Azure/device-models-tools/wiki/Resolution-Convention#unique-id-elements
++ Any specified `@id` on sub elements will be checked to see if it *resembles* a DTMI. If not, it will be ignored, as described in https://github.com/Azure/iot-plugandplay-models-tools/wiki/Resolution-Convention#unique-id-elements
     + If so, the DTMI **MUST** follow a namespace scoping.
     > Example: a file specifying `dtmi:com:example:person;1` can have a schema defined for `dtmi:com:example:person:phoneNumber;1` but cannot have a schema defined for `dtmi:com:telephone:number;1`
 + The DTDL parser will run against each if the submitted file(s) and ensure they will parse independently.

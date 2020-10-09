@@ -1,6 +1,6 @@
 The test environment consists of:
 
-## https://github.com/Azure/device-models-test
+## https://github.com/Azure/iot-plugandplay-models-test
 Repo with models to test the submission pipeline
 
 ## https://devicemodelstest.blob.core.windows.net/$web
