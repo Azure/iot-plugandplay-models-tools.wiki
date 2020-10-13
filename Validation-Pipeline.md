@@ -46,4 +46,11 @@ _checks may run in parallel; order not guaranteed_
 - Manual inspection of the PR will be guaranteed in 3 business days.
 - Raise an issue on the repository using the (template name to be determined) issue template.
 
+## Branch Protection Rules
+
+The following branch protection rules will be applied and enforced.
+
+![Default Branch Protection Rules](https://gist.githubusercontent.com/digimaun/4aff423af8f9aa864be8d9003a0dd2db/raw/0cf4424b41200f379fe7fe4c1302ddec7e6a84d4/branchProtectionRules.PNG)
+
+
 
