@@ -1,4 +1,4 @@
-# Device Model Repository Specs
+# Device Models Repository Specs
 
 Identified [[Workstreams]]
 
