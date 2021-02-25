@@ -83,12 +83,15 @@ The SDK, CLI and Samples will be released within the next schedule
 |.NET| CLI| v1.0.0| TBD|
 |.NET| Samples| v1.0.0| TBD|
 |Node| SDK | Internal Preview| TBD|
-|Node| CLI | Internal Preview| TBD|
 |Node| SDK | Public Preview| TBD|
-|Node| CLI| Public Preview| TBD|
 |Node| SDK | v1.0.0| TBD|
-|Node| CLI| v1.0.0| TBD|
 |Node| Samples| v1.0.0| TBD|
+|Python| SDK | Internal Preview| TBD|
+|Python| SDK | Public Preview| TBD|
+|Python| SDK | v1.0.0| TBD|
+|Python| Samples| v1.0.0| TBD|
+
+
 
 
 
