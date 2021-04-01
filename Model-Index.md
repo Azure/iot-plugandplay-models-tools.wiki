@@ -1,0 +1,17 @@
+# The Index file
+The publishing location of the Public Device Model Repository [https://devicemodels.azure.com](https://devicemodels.azure.com) will contain an `index.json` file at the root with a JSON map, indexed by `@id` of all the interfaces available in the master branch at the time of publishing.
+
+## File Format
+
+```json
+{
+  "dtmi:com:example:TemperatureController;1": {
+    "displayName": "Temperature Controller",
+    "description": "Device with two thermostats and remote reboot."
+  },
+  "dtmi:com:example:Thermostat;1": {
+    "displayName": "Thermostat",
+    "description": "Reports current temperature and provides desired temperature control."
+  }
+}
+``` 
