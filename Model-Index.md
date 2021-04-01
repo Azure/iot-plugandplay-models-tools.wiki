@@ -15,3 +15,8 @@ The publishing location of the Public Device Model Repository [https://devicemod
   }
 }
 ``` 
+
+## Client expectations
+
+DMR clients should not make any assumptions about this file, if found, it can be used to improve developer experiences to provide intellisense based on DTMIs and their descriptions. 
+
