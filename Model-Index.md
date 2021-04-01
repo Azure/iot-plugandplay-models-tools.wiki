@@ -11,10 +11,11 @@ The publishing location of the Public Device Model Repository [https://devicemod
   },
   "dtmi:com:example:Thermostat;1": {
     "displayName": "Thermostat",
-    "description": "Reports current temperature and provides desired temperature control."
   }
 }
 ``` 
+
+> Note: `displayName` and `description` are optional, if not available in the source interface they wont be available, instead of being assigned to `null`
 
 ## Client expectations
 
