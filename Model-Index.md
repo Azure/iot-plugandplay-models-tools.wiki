@@ -14,12 +14,14 @@ The `models` property consists of an object indexed by Digital Twins Model Ident
 
 The `version` property indicates the version of the model index, which will be consistent across index pages.
 
-## Index File Format
+## Index file format example
+
+This is an example of the root index file index.json
 
 ```json
 {
   "links": {
-    "next": "index.page.2ba5e714ac3845f08166963df8b82bc4.json",
+    "next": "index.page.1.json",
     "self": "index.json"
   },
   "models": {
@@ -31,6 +33,24 @@ The `version` property indicates the version of the model index, which will be c
       "displayName": "Thermostat"
     },
     ...
+  },
+  "version": "1.0"
+}
+```
+
+The following is an example of a terminal index page
+
+```json
+{
+  "links": {
+    "prev": "index.json",
+    "self": "index.page.1.json"
+  },
+  "models": {
+    "dtmi:com:example:azurertos:gsg;1": {
+      "displayName": "Getting Started Guide",
+      "description": "Example model for the Azure RTOS Getting Started Guides"
+    }
   },
   "version": "1.0"
 }
