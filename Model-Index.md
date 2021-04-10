@@ -60,4 +60,4 @@ The following is an example of a terminal index page
 
 ## Index expectations
 
-The IoT models repository index pattern may evolve over time. The intent is to power UX against the models repository.
+The IoT models repository index pattern is preview and can evolve over time. The intent is to power UX against the models repository.
