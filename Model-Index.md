@@ -8,7 +8,7 @@ The object model contained within `index.json` will have at least three top leve
 
 The `links` property is an object which contains at least the `self` property which is the string value of the current index file name. If `index.json` contains only `self` there are no pages to process. Other properties include `next` and `prev`. If `next` is available, there exists another index page for the client to consume in order to accumulate the full set of models available on the repository. If `prev` is available, the client is able to traverse to the prior index page.
 
-Index pages are always siblings to the root page (`index.json`).
+Index pages are always relative to the root index file (`index.json`).
 
 The `models` property consists of an object indexed by Digital Twins Model Identifiers (`@id`) and the value being an object with a number of the respective models key attributes. The attributes will include at least the `displayName` and `description`.
 
