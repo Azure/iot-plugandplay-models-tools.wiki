@@ -16,7 +16,28 @@ The `version` property indicates the version of the model index, which will be c
 
 ## Index file format example
 
-This is an example of the root index file index.json
+This is an example of the root index file `index.json` with no pages.
+
+```json
+{
+  "links": {
+    "self": "index.json"
+  },
+  "models": {
+    "dtmi:com:example:TemperatureController;1": {
+      "displayName": "Temperature Controller",
+      "description": "Device with two thermostats and remote reboot."
+    },
+    "dtmi:com:example:Thermostat;1": {
+      "displayName": "Thermostat"
+    },
+    ...
+  },
+  "version": "1.0"
+}
+```
+
+In this example `index.json` shows there is another page to consume.
 
 ```json
 {
