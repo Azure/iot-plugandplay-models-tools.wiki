@@ -14,8 +14,8 @@ Additionally, the publishing process will produce two files:
     "index": true
   },
   "publishDateUtc": "2021-04-12T23:52:29.820611+00:00",
-  "sourceRepo": "digimaun/iot-plugandplay-models",
-  "totalModelCount": 331
+  "sourceRepo": "Azure/iot-plugandplay-models",
+  "totalModelCount": 336
 }
 ```
 
