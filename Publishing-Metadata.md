@@ -4,16 +4,18 @@ The public DMR uses a publishing pipeline to copy the latest version available i
 
 Additionally, the publishing process will produce two files:
 
-## `last-snapshot.json`
+## `metadata.json`
 
 ```
 {
-  'publishingDate' : 2021-04-21T11:21:01,
-  'numOfInterfaces: 345,
-  'sourceRepo' : '/Azure/iot-plugandplay-models',
-  'commit' : 'c90909a887696c98c..'
-  'expanded' : true,
-  'index' : true
+  "commitId": "1aef208a5dd7df058f46058fbb565dda5876fccd",
+  "features": {
+    "expanded": true,
+    "index": true
+  },
+  "publishDateUtc": "2021-04-12T23:52:29.820611+00:00",
+  "sourceRepo": "digimaun/iot-plugandplay-models",
+  "totalModelCount": 331
 }
 ```
 
