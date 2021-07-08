@@ -1,6 +1,6 @@
 _Optional Requirement_
 
-The public DMR uses a publishing pipeline to copy the latest version available in the `main` branch to the public storage account. During this process we copy not only the individual interfaces, but also the `expanded` version with the full dependency chain.
+The IoT Models Repository service uses a pipeline to process and publish models content in the default branch (currently `main`) to storage. During this process our tooling generates `expanded` versions of all models containing the full dependency chain.
 
 Additionally, the publishing process will produce two files:
 
