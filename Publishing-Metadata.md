@@ -1,6 +1,6 @@
 _Optional Requirement_
 
-The IoT Models Repository service uses a pipeline to process and publish models content in the default branch (currently `main`) to storage. During this process our tooling generates and stores `expanded` versions of all models containing the full dependency chain.
+The IoT models repository uses a pipeline to process and publish models content merged in the default branch (currently `main`) to storage. During this process our tooling generates and stores `expanded` versions of all models containing the full dependency chain.
 
 Additionally, the publishing process will produce two files:
 
