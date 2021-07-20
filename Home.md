@@ -7,10 +7,7 @@ Identified [[Workstreams]]
 This wiki hosts the following specs.
 
 - [x] [[Architecture]]
-- [x] [[MVP-GA]]
 - [x] [[Resolution Convention]]
 - [x] [[Validation-Pipeline]]
-- [x] [[Storage Options]]
 - [x] [[Resolvers]]
-- [x] [[Test Environments]]
 - [ ] [[Model Ownership]] 
