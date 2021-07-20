@@ -34,6 +34,9 @@ _checks may run in parallel; order not guaranteed_
 - Reserved word found in root ID
 
 ## Manual approvals
+
+[[Manual Approvals Playbook]]
+
 1. Ensure that a code owner (if any has been configured) has approved the request
 1. Ensure that the validation has completed without errors.
 1. Investigate any warnings (content/secrets)
