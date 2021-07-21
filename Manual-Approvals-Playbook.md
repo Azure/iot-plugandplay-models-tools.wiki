@@ -22,7 +22,7 @@
 - Check for opportunities to use `schemas` to avoid duplication
 - Check if the central context is needed
 - Models using advanced features such as `extends` or custom semantic types, must be validated in Central by importing manually
-- Suggest to follow the [[DTDL Naming Conventions]]
+- Suggest to follow the [[DTDL Naming Guidelines]]
 
 
 # Review Times
