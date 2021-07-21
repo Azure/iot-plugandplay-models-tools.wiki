@@ -20,6 +20,11 @@
 - Check for spelling/grammar errors in `displayName`, `description` and `comments` fields
 - Check for opportunities to use Semantic types in Telemetry and Properties
 - Check for opportunities to use `schemas` to avoid duplication
+- Check if the central context is needed
+- Models using advanced features such as `extends` or custom semantic types, must be validated in Central by importing manually
 
+# Review Times
 
+- PRs will be reviewed within a 3 business days
+- PRs in *Changes Requested* state will be closed if there is no activity in 15 days
  
