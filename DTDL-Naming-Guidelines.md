@@ -48,7 +48,7 @@ Interfaces share a common set of properties.
 |description|string|Should contain full sentences, each beginning with a capital letter and ending with appropriate punctuation.|
 |displayName|string|Should start with a capital letter. If the display name consists of multiple words, then each word should be capitalized.|
 
-#Telemetry 
+# Telemetry 
 
 The following table lists the properties of the Telemetry class. 
 
